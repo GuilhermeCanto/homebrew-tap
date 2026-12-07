@@ -1,6 +1,6 @@
 cask "kota" do
   version "0.1.0"
-  sha256 "a4de9ad0d813dc566b193129ebd4f37d60c9871c3c78839377ef428eff6a57a4"
+  sha256 "4de8a16e07104f7860041e59ae20a06338328ac9ae5aa8357c4747e3afc0f3ac"
 
   url "https://github.com/GuilhermeCanto/kota/releases/download/v#{version}/Kota-#{version}.dmg"
   name "Kota"
@@ -27,8 +27,8 @@ cask "kota" do
   ]
 
   caveats <<~EOS
-    Kota is not signed with an Apple Developer ID yet, so macOS asks before its first launch.
-    Right-click Kota in Applications, choose Open, then Open again. If macOS still refuses, open
-    System Settings > Privacy & Security and click Open Anyway.
+    Kota is not notarized by Apple yet, so macOS blocks its first launch. Open Kota once, click
+    Done, then open System Settings > Privacy & Security, click Open Anyway next to Kota, and
+    confirm. You only do this once.
   EOS
 end
